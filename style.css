@@ -1,0 +1,9 @@
+.block {
+  width: 150px;
+  height: 150px;
+  background-color: rgb(54, 48, 48);
+}
+
+.green {
+  background-color: green;
+}
