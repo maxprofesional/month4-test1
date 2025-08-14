@@ -54,6 +54,6 @@ request.onload = () => {
   const data = JSON.parse(request.response);
 
   Object.keys(data).forEach((key) => {
-    console.log(key, data[key]);
+    console.log(`${key}: ${data[key]}`);
   });
 };
